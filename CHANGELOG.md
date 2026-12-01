@@ -19,6 +19,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- **DOME DEV2 tenant brand (EUD-392)** — `tenants/dome-dev2/`, a copy of `tenants/dome/` (theme,
+  logos, favicon and the email images) whose `walletUrl` is `https://wallet.dome-marketplace-dev2.org`.
+  `dome-dev2` is the STG tenant that serves DOME's DEV2 environment.
 - **EUDIStack email images** — `tenants/eudistack/email/logo.png` and `header-bg.png`
   (transparent, 640x190), the images the issuer and EBW emails load for a tenant whose
   `email-branding.yaml` block sets `logo` / `header-background`. `sandbox` and `platform`
