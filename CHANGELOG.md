@@ -10,6 +10,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- **DOME DEV2 domains (EUD-392)** — in `tenants/custom-domain.json`, `issuer.`, `wallet.` and
+  `verifier.dome-marketplace-dev2.org` resolve to the `dome-dev2` tenant instead of `dome`, and their
+  URL block (`env.dev`) moves from `tenants.dome` to `tenants["dome-dev2"]`. They are only used once
+  DOME points its DNS to STG; the SBX and PRO entries of `dome` do not change.
 - **CGCOM favicon (EUD-341)** — `tenants/cgcom/favicon.png` is now the whole CGCOM logo scaled
   to 180 px high and centred on a white 180x180 square, about 30 KB. The previous file was the
   same logo at 2019x2219 px and 420 KB, far too heavy for a favicon. A single file serves
