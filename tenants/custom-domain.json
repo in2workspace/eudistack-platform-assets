@@ -41,15 +41,15 @@
       "envId": "sbx"
     },
     "issuer.dome-marketplace-dev2.org": {
-      "tenantId": "dome",
+      "tenantId": "dome-dev2",
       "envId": "dev"
     },
     "wallet.dome-marketplace-dev2.org": {
-      "tenantId": "dome",
+      "tenantId": "dome-dev2",
       "envId": "dev"
     },
     "verifier.dome-marketplace-dev2.org": {
-      "tenantId": "dome",
+      "tenantId": "dome-dev2",
       "envId": "dev"
     },
     "issuer.dome-marketplace.eu": {
@@ -83,15 +83,19 @@
           "verifier": "https://verifier.dome-marketplace-sbx.org/verifier",
           "wallet": "https://wallet.dome-marketplace-sbx.org"
         },
-        "dev": {
-          "issuer": "https://issuer.dome-marketplace-dev2.org/issuer",
-          "verifier": "https://verifier.dome-marketplace-dev2.org/verifier",
-          "wallet": "https://wallet.dome-marketplace-dev2.org"
-        },
         "pro": {
           "issuer": "https://issuer.dome-marketplace.eu/issuer",
           "verifier": "https://verifier.dome-marketplace.eu/verifier",
           "wallet": "https://wallet.dome-marketplace.eu"
+        }
+      }
+    },
+    "dome-dev2": {
+      "env": {
+        "dev": {
+          "issuer": "https://issuer.dome-marketplace-dev2.org/issuer",
+          "verifier": "https://verifier.dome-marketplace-dev2.org/verifier",
+          "wallet": "https://wallet.dome-marketplace-dev2.org"
         }
       }
     }
