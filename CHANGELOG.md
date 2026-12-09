@@ -10,6 +10,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- **DOME DEV2 issuance types (EUD-392)** — `tenants/issuance-ui.json` gets a `dome-dev2` entry with the
+  same `allowedCredentials` as `dome` (LEARCredentialEmployee and LEARCredentialMachine, W3C and SD-JWT).
+  Without it, `dome-dev2` fell back to `default` and only offered LEARCredentialEmployee.
 - **DOME DEV2 domains (EUD-392)** — in `tenants/custom-domain.json`, `issuer.`, `wallet.` and
   `verifier.dome-marketplace-dev2.org` resolve to the `dome-dev2` tenant instead of `dome`, and their
   URL block (`env.dev`) moves from `tenants.dome` to `tenants["dome-dev2"]`. They are only used once
