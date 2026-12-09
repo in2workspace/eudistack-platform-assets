@@ -29,6 +29,14 @@
         "learcredential.machine.w3c",
         "learcredential.machine.sd"
       ]
+    },
+    "dome-dev2": {
+      "allowedCredentials": [
+        "learcredential.employee.w3c",
+        "learcredential.employee.sd",
+        "learcredential.machine.w3c",
+        "learcredential.machine.sd"
+      ]
     }
   }
 }
