@@ -9,7 +9,7 @@
     "logoUrl": "/assets/tenant/dome-logo.svg",
     "logoDarkUrl": "/assets/tenant/logo-dark.svg",
     "faviconUrl": "/assets/tenant/favicon.png",
-    "pwaIconUrl": null,
+    "pwaIconUrl": "/assets/tenant/favicon.png",
     "card": {
       "background": "#00ADD3",
       "gradientEnd": "#0098BA",
