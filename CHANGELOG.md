@@ -8,12 +8,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
-### Changed (hotfix/cgcom-ux-improvements, pending client approval)
-
-- **CGCOM action colour (UX review CGCOM, point 4)** — `tenants/cgcom/theme.json` gets `branding.action`
-  (`#F9B000` on `#46484C`, the CGCOM yellow of the issuance portal). Its primary colour is white, so the
-  wallet drew its main buttons white on a white page. Needs the wallet with `branding.action` support.
-
 ### Changed
 
 - **DOME DEV2 issuance types (EUD-392)** — `tenants/issuance-ui.json` gets a `dome-dev2` entry with the

@@ -18,10 +18,6 @@
     "auth": {
       "background": "#ffffff",
       "gradientEnd": "#ffffff"
-    },
-    "action": {
-      "background": "#F9B000",
-      "text": "#46484C"
     }
   },
   "content": {
