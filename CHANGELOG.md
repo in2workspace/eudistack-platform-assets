@@ -10,6 +10,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- **DOME PWA icon margin** — `tenants/dome/` and `tenants/dome-dev2/`: new `pwa-icon.png` (512×512, opaque
+  white, the DOME symbol centred with a margin, inside the `maskable` safe zone) and `theme.json` points
+  `pwaIconUrl` to it instead of `favicon.png`, whose symbol almost reached the edge of the icon on the
+  phone. `favicon.png` does not change.
 - **DOME PWA icon** — `tenants/dome/` and `tenants/dome-dev2/`: `favicon.png` goes from 500×500 to 512×512
   (the same image centred on a transparent canvas, not rescaled) and `theme.json` sets `pwaIconUrl` to it.
   The installed Wallet now shows the DOME icon instead of the generic one; the Wallet declares that icon as
