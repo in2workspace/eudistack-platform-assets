@@ -10,6 +10,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- **DOME PWA icon** — `tenants/dome/` and `tenants/dome-dev2/`: `favicon.png` goes from 500×500 to 512×512
+  (the same image centred on a transparent canvas, not rescaled) and `theme.json` sets `pwaIconUrl` to it.
+  The installed Wallet now shows the DOME icon instead of the generic one; the Wallet declares that icon as
+  192×192, 512×512 and maskable, so it must really be 512×512.
 - **DOME DEV2 issuance types (EUD-392)** — `tenants/issuance-ui.json` gets a `dome-dev2` entry with the
   same `allowedCredentials` as `dome` (LEARCredentialEmployee and LEARCredentialMachine, W3C and SD-JWT).
   Without it, `dome-dev2` fell back to `default` and only offered LEARCredentialEmployee.
