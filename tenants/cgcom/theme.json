@@ -24,7 +24,7 @@
     "links": [],
     "footer": null,
     "knowledgeBaseUrl": "https://docs.eudistack.net",
-    "supportUrl": "https://cgcom.dev.eudistack.net/issuance-portal/incidents",
+    "supportUrl": "/issuance-portal/incidents",
     "walletUrl": "https://wallet.cgcom.demo.fikua.com",
     "walletUrlTest": null,
     "showWalletUrlTest": false
