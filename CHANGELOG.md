@@ -16,6 +16,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   STG and PRO: the Login (`eudistack-mfe-login`) is served on the same tenant host as the portal, so
   each environment opens its own form. The Wallet only takes an `https` URL and keeps its default,
   `https://docs.eudistack.net/`, as before.
+- **DOME PWA icon margin** — `tenants/dome/` and `tenants/dome-dev2/`: new `pwa-icon.png` (512×512, opaque
+  white, the DOME symbol centred with a margin, inside the `maskable` safe zone) and `theme.json` points
+  `pwaIconUrl` to it instead of `favicon.png`, whose symbol almost reached the edge of the icon on the
+  phone. `favicon.png` does not change.
+- **DOME PWA icon** — `tenants/dome/` and `tenants/dome-dev2/`: `favicon.png` goes from 500×500 to 512×512
+  (the same image centred on a transparent canvas, not rescaled) and `theme.json` sets `pwaIconUrl` to it.
+  The installed Wallet now shows the DOME icon instead of the generic one; the Wallet declares that icon as
+  192×192, 512×512 and maskable, so it must really be 512×512.
 - **DOME DEV2 issuance types (EUD-392)** — `tenants/issuance-ui.json` gets a `dome-dev2` entry with the
   same `allowedCredentials` as `dome` (LEARCredentialEmployee and LEARCredentialMachine, W3C and SD-JWT).
   Without it, `dome-dev2` fell back to `default` and only offered LEARCredentialEmployee.
