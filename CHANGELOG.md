@@ -10,6 +10,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- **CGCOM support link (hotfix/cgcom-ux-improvements)** — the `supportUrl` of `tenants/cgcom/theme.json`
+  is `/issuance-portal/incidents`, the contact form of the issuance portal, instead of
+  `https://docs.eudistack.net/`. It is a path, not a URL, because the same file is published to DEV,
+  STG and PRO: the Login (`eudistack-mfe-login`) is served on the same tenant host as the portal, so
+  each environment opens its own form. The Wallet only takes an `https` URL and keeps its default,
+  `https://docs.eudistack.net/`, as before.
 - **DOME PWA icon margin** — `tenants/dome/` and `tenants/dome-dev2/`: new `pwa-icon.png` (512×512, opaque
   white, the DOME symbol centred with a margin, inside the `maskable` safe zone) and `theme.json` points
   `pwaIconUrl` to it instead of `favicon.png`, whose symbol almost reached the edge of the icon on the
@@ -34,6 +40,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- **CGCOM email logo (hotfix/cgcom-ux-improvements)** — `tenants/cgcom/email/logo.png` (531x108,
+  transparent, about 40 KB), the logo the issuer and EBW emails load for `cgcom`, whose
+  `email-branding.yaml` block sets `logo: true`. The emails show it 54 px high.
 - **DOME DEV2 tenant brand (EUD-392)** — `tenants/dome-dev2/`, a copy of `tenants/dome/` (theme,
   logos, favicon and the email images) whose `walletUrl` is `https://wallet.dome-marketplace-dev2.org`.
   `dome-dev2` is the STG tenant that serves DOME's DEV2 environment.
